@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1 Score
+Logistic Regression,99.73%,99.73%,99.73%,99.73%
+Random Forest,100.00%,100.00%,100.00%,100.00%
+XGBoost,99.98%,99.98%,99.98%,99.98%
